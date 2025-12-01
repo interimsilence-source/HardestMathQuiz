@@ -1,0 +1,243 @@
+I will upload a JSON file that contains 150 math questions.
+Build a full website called “Hardest 150 Math for DSAT” with the following requirements:
+
+
+---
+
+🎨 1. UI / UX DESIGN REQUIREMENTS
+
+A. Full Bluebook Interface (Must Look SAME or BETTER)
+
+Top navigation bar like Bluebook:
+
+Directions
+
+Timer
+
+Calculator button
+
+Reference button
+
+Fullscreen toggle
+
+
+Clean, white, Apple-style minimal UI
+
+Smooth transitions
+
+Responsive on both mobile + laptop
+
+Scrollable layout
+
+Proper padding + spacing
+
+Fullscreen mode should keep the same layout but expand content
+
+
+
+---
+
+📝 2. QUESTION RENDERING SYSTEM
+
+The system must automatically detect question type from JSON:
+
+(1) MCQ (Multiple Choice) Style
+
+Exactly like Bluebook MCQ UI:
+
+4 answer options (A, B, C, D)
+
+Each option inside a rounded rectangle
+
+Tap → highlight selected
+
+Elimination tool beside each option (small ✖ icon)
+
+Eliminated option becomes grey + slightly transparent
+
+Check button at bottom
+
+
+When I click CHECK:
+
+If correct → green border + “Correct” message
+
+If wrong → selected becomes red + show “Incorrect”
+
+
+
+---
+
+(2) Free Response Style
+
+Exactly like Bluebook free response:
+
+Grey input box
+
+User types numeric answer
+
+Check button
+
+
+On Check:
+
+Correct → green success message
+
+Incorrect → red incorrect message
+
+
+
+---
+
+📖 3. QUESTION NAVIGATION SYSTEM
+
+Must include:
+
+Next question
+
+Previous question
+
+Question number indicator (e.g., “12 of 150”)
+
+Quick jump panel (open drawer to see all questions)
+
+Automatically saves selected answers
+
+Automatically marks completed questions
+
+
+
+---
+
+🔍 4. PRACTICE MODE
+
+Home page includes:
+
+Title: Hardest 150 Math for DSAT
+
+Subtitle: “Practice Now”
+
+Start Quiz button
+
+Progress bar
+
+Design must look modern and clean
+
+
+
+---
+
+⚙ 5. FUNCTIONAL FEATURES
+
+✔ Fullscreen toggle
+
+✔ Auto-scroll to top on new question
+
+✔ Option elimination
+
+✔ Correct/Wrong check logic
+
+✔ JSON loading & parsing
+
+✔ Local storage save (optional)
+
+✔ Mobile friendly buttons & layout
+
+✔ Smooth animations
+
+
+---
+
+💻 6. TECHNOLOGY REQUIREMENTS
+
+Use:
+
+React + Vite
+
+Tailwind CSS
+
+Framer Motion (for animations)
+
+ShadCN UI components
+
+Prefer modern React hooks
+
+Clean component structure
+
+
+I will upload the JSON file.
+Your job is to:
+
+1. Parse the JSON
+
+
+2. Detect question type
+
+
+3. Render UI accordingly
+
+
+4. Build full website
+
+
+5. Provide complete code + folder structure
+
+
+6. Ensure the UI is identical to Bluebook style
+
+
+7. Make it production-ready
+
+
+
+
+---
+
+🗂 7. JSON FORMAT EXAMPLE
+
+The JSON file contains objects like:
+
+{
+  "id": 1,
+  "type": "mcq",
+  "question": "What is the value of x?",
+  "options": ["2", "3", "4", "5"],
+  "answer": "C",
+  "difficulty": "hard"
+}
+
+or
+
+{
+  "id": 2,
+  "type": "free_response",
+  "question": "Solve for x: 3x - 7 = 11",
+  "answer": "6"
+}
+
+Your system must support both.
+
+
+---
+
+🧠 8. FINAL EXPECTATION
+
+Provide:
+
+Full code
+
+All pages (home, quiz, results)
+
+All components
+
+Tailwind classes
+
+Responsive layout
+
+Working logic
+
+Exactly Bluebook-level polish
+
+Smooth UI
+
+Ready to deploy

@@ -1,0 +1,788 @@
+{
+  "questions": [
+    {
+      "number": "1",
+      "type": "Algebra",
+      "text": "$(x+7)$ is a factor of the quadratic function $y=f(x)$ and $x=c$ is a positive zero of the function. If the minimum of the function is $(\\frac{63}{8},k)$ what is the value of c?",
+      "math": [
+        "\\(x+7\\)",
+        "\\(y=f(x)\\)",
+        "\\(x=c\\)",
+        "\\(\\left(\\frac{63}{8},k\\right)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "22.75"
+    },
+    {
+      "number": "2",
+      "type": "Trigonometry / Algebra",
+      "text": "For two acute angles, $\\angle A$ and $\\angle B$, $\\cos A = \\sin B$. The measures, in degrees, of $\\angle A$ and $\\angle B$ are $13x+10$ and $48+3x$, respectively. What is the value of x?",
+      "math": [
+        "\\(\\angle A\\)",
+        "\\(\\angle B\\)",
+        "\\(\\cos A = \\sin B\\)",
+        "\\(13x+10\\)",
+        "\\(48+3x\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "2"
+    },
+    {
+      "number": "3",
+      "type": "Linear Functions",
+      "text": "A baseball coach charges each athlete $150 for the first month and $95 for each additional month. Which of the following functions correctly represents the total revenue $R(m)$, in dollars, for m months and n athletes, where m and n are positive integers?",
+      "math": [
+        "\\(R(m)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(R(m)=95mn+55\\)",
+        "B) \\(R(m)=95mn+150\\)",
+        "C) \\(R(m)=95mn+55n\\)",
+        "D) \\(R(m)=95mn+150n\\)"
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "4",
+      "type": "System of Equations",
+      "text": "In the given system of equations, p is a constant. The graphs of the equations in the given system intersect at exactly one point, (x, y) in the xy-plane. Which of the following could be the value of x?",
+      "math": [
+        "$$y=-3x^{2}-58$$",
+        "$$y=px-46$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) -2",
+        "B) -4",
+        "C) 12",
+        "D) 16"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "5",
+      "type": "Functions",
+      "text": "For the given function $f(x)$, which of the following gives the equation for the function $f(x)+20$, given that the point (-4, 0) lies on the graph of $f(x)-20$?",
+      "math": [
+        "\\(f(x)=-7x+b\\)",
+        "\\(f(x)+20\\)",
+        "\\((-4, 0)\\)",
+        "\\(f(x)-20\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(f(x)=-7x-28\\)",
+        "B) \\(f(x)=-7x-8\\)",
+        "C) \\(f(x)=-7x+8\\)",
+        "D) \\(f(x)=-7x+12\\)"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "6",
+      "type": "Percentages",
+      "text": "The positive number a is 480% of the number b, and a is 70% of the number c. If c is p% of b, which of the following is closest to the value of p?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 267",
+        "B) 336",
+        "C) 550",
+        "D) 685"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "7",
+      "type": "Exponential Functions",
+      "text": "The exponential function given above passes through points (c, 8) and (2c, 350). What is a possible value of b?",
+      "math": [
+        "$$f(x)=a^{x}-b$$",
+        "\\((c, 8)\\)",
+        "\\((2c, 350)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "11"
+    },
+    {
+      "number": "8",
+      "type": "Geometry / Table",
+      "text": "The table gives the volume of two similar cylinders. If the radius of cylinder A is 9 cm. What is the value of $j-k$?",
+      "math": [
+        "\\(j-k\\)",
+        "\\(Volume = \\pi r^{2}h\\)",
+        "\\(Surface area = 2\\pi r^{2}+2\\pi rh\\)"
+      ],
+      "table": "<table border='1'><thead><tr><th>Cylinder</th><th>Volume</th><th>Surface Area</th></tr></thead><tbody><tr><td>A</td><td>1,296\\pi</td><td>k\\pi</td></tr><tr><td>B</td><td>162,000\\pi</td><td>j\\pi</td></tr></tbody></table>",
+      "images": [],
+      "options": [],
+      "answer": "10,800"
+    },
+    {
+      "number": "9",
+      "type": "Exponential Growth",
+      "text": "For the function f, for every increase of $\\frac{1}{2}$ in the value of x, the value of $f(x)$ increases by a factor of c, where c is a constant. Which of the following forms of function f displays the value of c as the base or coefficient?",
+      "math": [
+        "\\(\\frac{1}{2}\\)",
+        "\\(f(x)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(f(x)=56(2)^{6x}\\)",
+        "B) \\(f(x)=56(8)^{2x}\\)",
+        "C) \\(f(x)=56(64)^{x}\\)",
+        "D) \\(f(x)=56(4,096)^{\\frac{x}{2}}\\)"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "10",
+      "type": "Quadratics",
+      "text": "The quadratic function $ax^{2}+200x+c$ has at least one real solution. What is the greatest possible value of ac?",
+      "math": [
+        "\\(ax^{2}+200x+c\\)",
+        "\\(ac\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "10,000"
+    }
+  ]
+}
+
+{
+  "questions": [
+    {
+      "number": "11",
+      "type": "Geometry",
+      "text": "A polygon has exactly 97 sides. If the measure of each of the 97 interior angles of this polygon is $(180p)^{\\circ}$, what is the value of p?",
+      "math": [
+        "\\(180p\\)^{\\circ}"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "95/97"
+    },
+    {
+      "number": "12",
+      "type": "Unit Conversion",
+      "text": "A certain town has an area of 5.48 square miles. Which of the following is closest to the area, in square yards, of this town? (1 mile = 1,760 yards)",
+      "math": [
+        "\\(1\\text{ mile}=1,760\\text{ yards}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 552",
+        "B) 964",
+        "C) 9,645",
+        "D) 16,974,848"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "13",
+      "type": "System of Equations",
+      "text": "One of the two equations in a system of linear equations is given. The system has no solution. Which equation could be the second equation in this system?",
+      "math": [
+        "$$7x=105y-133$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(x=15y\\)",
+        "B) \\(\\frac{1}{7}x=15y\\)",
+        "C) \\(x=15y-19\\)",
+        "D) \\(\\frac{1}{7}x=15y-19\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "14",
+      "type": "Trigonometry",
+      "text": "In triangle ABC, the sum of the measures of angle A and angle B is 90 degrees. The value of $\\sin(A)$ is $\\frac{2\\sqrt{7}}{8}$. What is the value of $\\cos(B)$?",
+      "math": [
+        "\\(\\sin(A)\\)",
+        "\\(\\frac{2\\sqrt{7}}{8}\\)",
+        "\\(\\cos(B)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(\\frac{2\\sqrt{7}}{8}\\)",
+        "B) \\(\\frac{2\\sqrt{7}}{6}\\)",
+        "C) \\(\\frac{6\\sqrt{2}}{\\frac{14}{8}}\\)",
+        "D) \\(\\frac{o}{23\\sqrt{2}}\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "15",
+      "type": "Algebra",
+      "text": "What is the value of $\\frac{k}{25}$ if the given equation only has one solution?",
+      "math": [
+        "\\(\\frac{k}{25}\\)",
+        "$$25|x-4|=k$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) -5 only",
+        "B) 5 only",
+        "C) 5 or -5",
+        "D) 0"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "16",
+      "type": "System of Equations",
+      "text": "In the given system of equations, k is a constant. If the system has no solution, what is the value of k?",
+      "math": [
+        "$$\\frac{3}{8}x+\\frac{7}{5}y=\\frac{9}{7}-\\frac{7}{5}y$$",
+        "$$\\frac{5}{4}x+\\frac{9}{4}=ky+\\frac{4}{3}$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "-28/3 or -9.333"
+    },
+    {
+      "number": "17",
+      "type": "Geometry (Circles)",
+      "text": "In the xy-plane, the graph of the given equation is a circle. Which point lies on this circle?",
+      "math": [
+        "$$(x+7)^{2}+(y-11)^{2}=25$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) (-7,11)",
+        "B) \\((11,-7)\\)",
+        "C) \\((\\sqrt{11}+7,\\sqrt{14}-11)\\)",
+        "D) \\((\\sqrt{11}-7,\\sqrt{14}+11)\\)"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "18",
+      "type": "Geometry / Algebra",
+      "text": "The area of a triangle is equal to $x^{2}$ square inches. The base of the triangle is $5+2x$ inches, and the height of the triangle is $x-2$ inches. What is the value of x?",
+      "math": [
+        "\\(x^{2}\\)",
+        "\\(5+2x\\)",
+        "\\(x-2\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 2.5",
+        "B) 2.7",
+        "C) 5",
+        "D) 10"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "19",
+      "type": "Geometry (Circles)",
+      "text": "A circle in the xy-plane has its center at (3, -7) and has a radius of 12. An equation of this circle is $x^{2}+y^{2}+ax+by+c=0$, where a, b, and c are constants. What is the value of c?",
+      "math": [
+        "\\(x^{2}+y^{2}+ax+by+c=0\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "-86"
+    },
+    {
+      "number": "20",
+      "type": "Geometry (Volume)",
+      "text": "Sphere A has a radius of 7x and sphere B has a radius of 91x. The volume of sphere B is how many times the volume of sphere A?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "2,197"
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "number": "21",
+      "type": "Functions / Algebra",
+      "text": "If $f(x)=3x^{2}+x-11$ and $g(x)=x+1$, what is $f(g(x))$?",
+      "math": [
+        "\\(f(x)=3x^{2}+x-11\\)",
+        "\\(g(x)=x+1\\)",
+        "\\(f(g(x))\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(3x^{2}+x-10\\)",
+        "B) \\(3x^{2}+7x-9\\)",
+        "C) \\(3x^{2}+7x-7\\)",
+        "D) \\(3x^{2}+7x-5\\)"
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "22",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the given figure, which equation is correct?",
+      "math": [],
+      "table": null,
+      "images": ["img_22_triangle.png"],
+      "options": [
+        "A) \\(\\cos(\\angle A)=\\frac{2}{3}\\)",
+        "B) \\(\\sin(\\angle C)=\\frac{2}{3}\\)",
+        "C) \\(\\sin(\\angle A)=\\frac{\\sqrt{5}}{3}\\)",
+        "D) \\(\\sin(\\angle C)=\\frac{\\sqrt{5}}{3}\\)"
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "23",
+      "type": "Statistics",
+      "text": "The total number of seniors in a school is 573. The school decides to conduct a survey by selecting a random sample of 27% of the seniors. Which of the following is the most appropriate range for the number of seniors to be surveyed?",
+      "math": [
+        "\\(27\\%\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 150-160",
+        "B) 160-170",
+        "C) 170-180",
+        "D) 180-190"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "24",
+      "type": "Polynomials",
+      "text": "If $f(x)=x^{3}-16x^{2}+cx+420$ has roots 12, 5, and -7. What is the value of c?",
+      "math": [
+        "\\(f(x)=x^{3}-16x^{2}+cx+420\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "-336"
+    },
+    {
+      "number": "25",
+      "type": "Exponential Growth",
+      "text": "The amount of money, in dollars, in a savings account can be modeled by the function $f(t)=1500(1.05)^{t}$, where t is the number of years since the account was opened. Which of the following is the total amount, in dollars, of interest earned after 35 years?",
+      "math": [
+        "\\(f(t)=1500(1.05)^{t}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "7,500"
+    },
+    {
+      "number": "26",
+      "type": "Trigonometric Identities",
+      "text": "What is the value of the following expression?",
+      "math": [
+        "$$\\sin^{2}\\left(\\frac{27\\pi}{40}\\right)+\\cos^{2}\\left(\\frac{27\\pi}{40}\\right)+\\frac{23}{40}$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "63/40 or 1.575"
+    },
+    {
+      "number": "27",
+      "type": "Linear Equations / Cost",
+      "text": "A business manufactures and sells tablets for a total of $333,000. It costs the business $47 to manufacture each tablet and has an overhead of $23,000 per month. How many tablets must be manufactured and sold per month to make a profit of $40,000?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "7,007"
+    },
+    {
+      "number": "28",
+      "type": "Probability",
+      "text": "A bag contains a number of black, red, and blue marbles. The number of red marbles is 10 less than the number of blue marbles. If there are 25 black marbles and 45 blue marbles, what is the probability of selecting a red or a black marble?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(\\frac{30}{90}\\)",
+        "B) \\(\\frac{50}{90}\\)",
+        "C) \\(\\frac{70}{90}\\)",
+        "D) \\(\\frac{45}{90}\\)"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "29",
+      "type": "Functions / Inverse",
+      "text": "If $f(x)=\\frac{3}{5}x+16$, what is the $y$-intercept of the graph of the function $f^{-1}(x)$?",
+      "math": [
+        "\\(f(x)=\\frac{3}{5}x+16\\)",
+        "\\(f^{-1}(x)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "4"
+    },
+    {
+      "number": "30",
+      "type": "Quadratics / Graph",
+      "text": "The graph of the quadratic equation $y=x^{2}+bx+c$ passes through the point $(2,0)$ and has a minimum y-value of -16. What is the value of c?",
+      "math": [
+        "\\(y=x^{2}+bx+c\\)",
+        "\\((2,0)\\)"
+      ],
+      "table": null,
+      "images": ["img_30_parabola.png"],
+      "options": [
+        "A) -14",
+        "B) -12",
+        "C) -8",
+        "D) -4"
+      ],
+      "answer": "C"
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "number": "31",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the figure, $\\angle EHG$ and $\\angle EFG$ are opposite angles in a quadrilateral, and $m\\angle HFE=48^{\\circ}$. What is the value of the sum of the measures of angles $\\angle FEG$ and $\\angle FHG$, in degrees?",
+      "math": [
+        "\\(\\angle EHG\\)",
+        "\\(\\angle EFG\\)",
+        "\\(m\\angle HFE=48^{\\circ}\\)",
+        "\\(\\angle FEG\\)",
+        "\\(\\angle FHG\\)"
+      ],
+      "table": null,
+      "images": ["img_31_angles_quadrilateral.png"],
+      "options": [],
+      "answer": "173"
+    },
+    {
+      "number": "32",
+      "type": "Linear Equations",
+      "text": "Which of the following describes the relationship between a line with a slope of $\\frac{1}{17}$ and a line with a slope of $-17$?",
+      "math": [
+        "\\(\\frac{1}{17}\\)",
+        "\\(-17\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) The two lines are parallel to each other.",
+        "B) The two lines are the same line.",
+        "C) The two lines are perpendicular to each other.",
+        "D) The two lines intersect but are not perpendicular."
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "33",
+      "type": "Statistics",
+      "text": "Data set A consists of 37 different values that have a minimum of 230, a maximum of 278, a mean of 244, and a standard deviation of 9. The values 230 and 278 are removed from the data set to create data set B. Which of the following statements is true?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) Both the mean and standard deviation of data set B are less than those in data set A.",
+        "B) Both the mean and standard deviation of data set B are greater than those in data set A.",
+        "C) The standard deviation of data set B is less than the standard deviation in data set A but the mean of both data sets is the same.",
+        "D) The standard deviation of data set B is greater than the standard deviation in data set A but the mean of both data sets is the same."
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "34",
+      "type": "Trigonometry (Diagram Required)",
+      "text": "In the given figure, what is the value of $\\sin B$?",
+      "math": [
+        "\\(\\sin B\\)"
+      ],
+      "table": null,
+      "images": ["img_34_triangle.png"],
+      "options": [
+        "A) \\(\\frac{40}{41}\\)",
+        "B) \\(\\frac{41}{9}\\)",
+        "C) \\(\\frac{40}{9}\\)",
+        "D) \\(\\frac{9}{41}\\)"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "35",
+      "type": "Arithmetic / Fractions",
+      "text": "What is the value of $\\frac{1}{2}+\\frac{1}{3}+\\frac{1}{4}$ of the $\\frac{48}{12}$ part of $\\frac{1}{3}$?",
+      "math": [
+        "\\(\\frac{1}{2}\\)",
+        "\\(\\frac{1}{3}\\)",
+        "\\(\\frac{1}{4}\\)",
+        "\\(\\frac{48}{12}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "2"
+    },
+    {
+      "number": "36",
+      "type": "Quadratics",
+      "text": "The $x$-intercepts of the quadratic function $f(x)=a(x-b)^{2}+c$ are $-2$ and $6$. The maximum value is $44$. What is the value of $f(4)$?",
+      "math": [
+        "\\(f(x)=a(x-b)^{2}+c\\)",
+        "\\(x\\)-intercepts: \\(-2\\) and \\(6\\)",
+        "\\(f(4)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 24",
+        "B) 36",
+        "C) 40",
+        "D) 42"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "37",
+      "type": "Linear Equations",
+      "text": "If $f(x)=2(x-5)+16$ and $f(x)=2(x-6)+k$, what is the value of $k$?",
+      "math": [
+        "\\(f(x)=2(x-5)+16\\)",
+        "\\(f(x)=2(x-6)+k\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 14",
+        "B) 18",
+        "C) 20",
+        "D) 22"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "38",
+      "type": "Table / Linear Model",
+      "text": "A business rents skateboards for an hourly rate $R$. The table shows the total cost $C$ (in dollars) for renting a skateboard for $H$ hours. Which of the following equations represents the relationship between $C$ and $H$?",
+      "math": [],
+      "table": "<table border='1'><thead><tr><th>H (hours)</th><th>C (cost)</th></tr></thead><tbody><tr><td>4</td><td>27</td></tr><tr><td>11</td><td>76.5</td></tr><tr><td>17</td><td>118.5</td></tr></tbody></table>",
+      "images": [],
+      "options": [
+        "A) \\(C=7.2H-1.8\\)",
+        "B) \\(C=7.0H+1.0\\)",
+        "C) \\(C=7.5H-3.0\\)",
+        "D) \\(C=7.1H-1.4\\)"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "39",
+      "type": "Algebra / Factoring",
+      "text": "If the area of a rectangle is $x^{2}+11x+24$ square units, what is the perimeter of the rectangle?",
+      "math": [
+        "\\(x^{2}+11x+24\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(2x+11\\)",
+        "B) \\(4x+22\\)",
+        "C) \\(2x+14\\)",
+        "D) \\(4x+28\\)"
+      ],
+      "answer": "4x+22"
+    },
+    {
+      "number": "40",
+      "type": "Geometry (Volume)",
+      "text": "The volume of a sphere is $972\\pi$ cubic inches. What is the value of the diameter, in inches, of the sphere?",
+      "math": [
+        "\\(972\\pi\\)",
+        "\\(V=\\frac{4}{3}\\pi r^{3}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "18"
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "number": "41",
+      "type": "Trigonometry (Diagram Required)",
+      "text": "In the given figure, the hypotenuse is 64 what is the $\\cos x$?",
+      "math": [
+        "\\(\\cos x\\)"
+      ],
+      "table": null,
+      "images": ["img_41_triangle_diagram.png"],
+      "options": [
+        "A) \\(\\frac{\\sqrt{3}}{2}\\)",
+        "B) \\(\\frac{1}{2}\\)",
+        "C) \\(\\frac{2\\sqrt{3}}{3}\\)",
+        "D) 2"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "42",
+      "type": "Algebra / Exponents",
+      "text": "If $\\frac{21}{x-10}=\\frac{3}{x}$, what is the value of $x-3$?",
+      "math": [
+        "\\(\\frac{21}{x-10}=\\frac{3}{x}\\)",
+        "\\(x-3\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "17"
+    },
+    {
+      "number": "43",
+      "type": "Linear Equations / Graph",
+      "text": "The function $f(x)=ax+b$ is graphed on the xy-plane. The $x$-intercept of the graph of $f(x)$ is $(6,0)$ and the $y$-intercept is $(0,-18)$. What is the value of $f(4)$?",
+      "math": [
+        "\\(f(x)=ax+b\\)",
+        "\\(x\\)-intercept \\((6,0)\\)",
+        "\\(y\\)-intercept \\((0,-18)\\)",
+        "\\(f(4)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 2",
+        "B) 6",
+        "C) -8",
+        "D) -6"
+      ],
+      "answer": "D"
+    },
+    {
+      "number": "44",
+      "type": "Geometry (Area)",
+      "text": "The area of a square is 81 square units. If the dimensions of the square are increased by $300\\%$, what is the area of the new square?",
+      "math": [
+        "\\(300\\%\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "1,296"
+    },
+    {
+      "number": "45",
+      "type": "Probability",
+      "text": "A card is selected from a standard deck of 52 cards. What is the probability that the card is a red card or a jack?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(\\frac{28}{52}\\)",
+        "B) \\(\\frac{26}{52}\\)",
+        "C) \\(\\frac{30}{52}\\)",
+        "D) \\(\\frac{35}{52}\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "46",
+      "type": "Linear Equations",
+      "text": "If $x$ is the median of a set of 19 consecutive integers, which of the following expressions represents the sum of the integers in the set?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(18x\\)",
+        "B) \\(19x\\)",
+        "C) \\(20x\\)",
+        "D) \\(39x\\)"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "47",
+      "type": "Geometry (Area)",
+      "text": "A circular field has a radius of 27. The area of the field is $A\\pi$. What is the value of A?",
+      "math": [
+        "\\(A\\pi\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "729"
+    },
+    {
+      "number": "48",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the given figure, if $m\\angle CAB=29^{\\circ}$ and $m\\angle ACB=31^{\\circ}$, what is the value of the measure of $\\angle APB$?",
+      "math": [
+        "\\(m\\angle CAB=29^{\\circ}\\)",
+        "\\(m\\angle ACB=31^{\\circ}\\)",
+        "\\(m\\angle APB\\)"
+      ],
+      "table": null,
+      "images": ["img_48_circle_angles.png"],
+      "options": [],
+      "answer": "60"
+    },
+    {
+      "number": "49",
+      "type": "Algebra / Absolute Value",
+      "text": "If $x|x|+4=0$, what is the value of $x$?",
+      "math": [
+        "\\(x|x|+4=0\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) -2",
+        "B) -1",
+        "C) 1",
+        "D) 2"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "50",
+      "type": "Functions",
+      "text": "The function $f(x)=2x^{2}+32x+c$ has a minimum value of -24. What is the value of c?",
+      "math": [
+        "\\(f(x)=2x^{2}+32x+c\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "104"
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "questions": [
+    {
+      "number": "51",
+      "type": "Geometry (Circles)",
+      "text": "The length of the arc of a circle is $15\\pi$ and the measure of the central angle is $60^{\\circ}$. What is the radius of the circle?",
+      "math": [
+        "\\(15\\pi\\)",
+        "\\(60^{\\circ}\\)",
+        "\\(L=r\\theta\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "45"
+    },
+    {
+      "number": "52",
+      "type": "Algebra / Exponents",
+      "text": "The $x$-intercept of the graph of $y=3(12)^{x}-k$ is $(3,0)$. What is the value of $k$?",
+      "math": [
+        "\\(y=3(12)^{x}-k\\)",
+        "\\((3,0)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "5,184"
+    },
+    {
+      "number": "53",
+      "type": "Rational Functions",
+      "text": "The function $f(x)=\\frac{4x^{2}-49}{2x-7}$ is defined for all values of $x$ except $x=a$. Which of the following is the value of $f(a)$?",
+      "math": [
+        "\\(f(x)=\\frac{4x^{2}-49}{2x-7}\\)",
+        "\\(x=a\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 0",
+        "B) 7",
+        "C) 14",
+        "D) 28"
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "54",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the given figure, if $m\\angle A=46^{\\circ}$, what is the value of $m\\angle C$?",
+      "math": [
+        "\\(m\\angle A=46^{\\circ}\\)",
+        "\\(m\\angle C\\)"
+      ],
+      "table": null,
+      "images": ["img_54_inscribed_quadrilateral.png"],
+      "options": [],
+      "answer": "44"
+    },
+    {
+      "number": "55",
+      "type": "Statistics / Mean",
+      "text": "A data set contains 10 numbers. If the sum of the 10 numbers is $1020$, what is the mean of the data set?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "102"
+    },
+    {
+      "number": "56",
+      "type": "Quadratics",
+      "text": "In the given equation, j and k are positive constants. The product of the solutions to the given equation is $ajk$, where $a$ is a constant. What is the value of $a$?",
+      "math": [
+        "$$77x^{2}+(7j+11k)x+jk=0$$",
+        "\\(ajk\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "1/77"
+    },
+    {
+      "number": "57",
+      "type": "System of Equations",
+      "text": "Which of the following is an equation of the line that passes through the point $(10, 1)$ and is parallel to the line $y=\\frac{1}{2}x+13$?",
+      "math": [
+        "\\((10, 1)\\)",
+        "\\(y=\\frac{1}{2}x+13\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(y=\\frac{1}{2}x-4\\)",
+        "B) \\(y=\\frac{1}{2}x+1\\)",
+        "C) \\(y=\\frac{1}{2}x+2\\)",
+        "D) \\(y=\\frac{1}{2}x-1\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "58",
+      "type": "Statistics / Median",
+      "text": "The table gives the list of the maximum speeds, in miles per hour (mph), of 11 different sports cars. What is the median speed, in mph, of the 11 sports cars?",
+      "math": [
+        "\\(\\text{mph}\\)"
+      ],
+      "table": "<table border='1'><thead><tr><th>210</th><th>212</th><th>212</th><th>213</th><th>215</th><th>216</th></tr></thead><tbody><tr><td>218</td><td>218</td><td>218</td><td>221</td><td>223</td><td>-</td></tr></tbody></table>",
+      "images": [],
+      "options": [],
+      "answer": "216"
+    },
+    {
+      "number": "59",
+      "type": "Algebra",
+      "text": "If $x^{2}+y^{2}=97$ and $x-y=5$, what is the value of $xy$?",
+      "math": [
+        "\\(x^{2}+y^{2}=97\\)",
+        "\\(x-y=5\\)",
+        "\\(xy\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "36"
+    },
+    {
+      "number": "60",
+      "type": "Geometry / Area",
+      "text": "The length of the diagonal of a square is $12\\sqrt{2}$ units. What is the area of the square, in square units?",
+      "math": [
+        "\\(12\\sqrt{2}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "144"
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "number": "61",
+      "type": "Functions",
+      "text": "The function $f(x)=2x^{3}+ax^{2}+bx-4$ has a remainder of 4 when divided by $x+1$ and a remainder of -10 when divided by $x-1$. What is the value of $a+b$?",
+      "math": [
+        "\\(f(x)=2x^{3}+ax^{2}+bx-4\\)",
+        "\\(x+1\\)",
+        "\\(x-1\\)",
+        "\\(a+b\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "3"
+    },
+    {
+      "number": "62",
+      "type": "Geometry (Area)",
+      "text": "The area of a circle is $1600\\pi$ square units. What is the circumference of the circle, in units?",
+      "math": [
+        "\\(1600\\pi\\)",
+        "\\(A=\\pi r^{2}\\)",
+        "\\(C=2\\pi r\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "80\\pi"
+    },
+    {
+      "number": "63",
+      "type": "System of Equations",
+      "text": "If $2x+y=12$ and $x=3y$, what is the value of $x$?",
+      "math": [
+        "\\(2x+y=12\\)",
+        "\\(x=3y\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "36/7"
+    },
+    {
+      "number": "64",
+      "type": "Exponents / Simplification",
+      "text": "Which of the following expressions is equivalent to $2^{x+3}\\cdot 4^{x-2}$?",
+      "math": [
+        "\\(2^{x+3}\\cdot 4^{x-2}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(2^{3x+3}\\)",
+        "B) \\(2^{3x-1}\\)",
+        "C) \\(8^{3x-1}\\)",
+        "D) \\(8^{3x+3}\\)"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "65",
+      "type": "Geometry (Perimeter)",
+      "text": "The perimeter of a square is 48. If the length of one side is $4x$, what is the value of $x$?",
+      "math": [
+        "\\(4x\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "3"
+    },
+    {
+      "number": "66",
+      "type": "Algebra / Solving",
+      "text": "If $x$ is a solution to the given equation, what is the value of $x+1$?",
+      "math": [
+        "$$\\sqrt{x-10}+x=12$$",
+        "\\(x+1\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 11",
+        "B) 12",
+        "C) 13",
+        "D) 14"
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "67",
+      "type": "Functions / Graph",
+      "text": "Which of the following functions is represented by the given graph?",
+      "math": [],
+      "table": null,
+      "images": ["img_67_parabola_graph.png"],
+      "options": [
+        "A) \\(f(x)=-2(x+5)^{2}+4\\)",
+        "B) \\(f(x)=-2(x-5)^{2}+4\\)",
+        "C) \\(f(x)=2(x+5)^{2}-4\\)",
+        "D) \\(f(x)=2(x-5)^{2}+4\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "68",
+      "type": "Geometry (Triangle Area)",
+      "text": "A triangle has side lengths of 15, 17, and 8. What is the area of the triangle, in square units?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "60"
+    },
+    {
+      "number": "69",
+      "type": "Geometry (Circle Equation)",
+      "text": "The equation of a circle is $x^{2}+y^{2}+12x-14y-12=0$. What is the radius of the circle?",
+      "math": [
+        "\\(x^{2}+y^{2}+12x-14y-12=0\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "10"
+    },
+    {
+      "number": "70",
+      "type": "Functions / Domain",
+      "text": "For the given function, what is the value of $f(-2)$?",
+      "math": [
+        "$$f(x) = \\begin{cases} x^{2}+7, & \\text{for } x\\leq -2 \\\\ \\sqrt{x+22}, & \\text{for } x>-2 \\end{cases}$$",
+        "\\(f(-2)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 11",
+        "B) 10",
+        "C) 4",
+        "D) 5"
+      ],
+      "answer": "A"
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "number": "71",
+      "type": "Functions / Inverse",
+      "text": "If $f(x)=2x^{3}+40$, what is $f^{-1}(x)$?",
+      "math": [
+        "\\(f(x)=2x^{3}+40\\)",
+        "\\(f^{-1}(x)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(f^{-1}(x)=\\sqrt[3]{\\frac{x-40}{2}}\\)",
+        "B) \\(f^{-1}(x)=\\sqrt[3]{\\frac{x}{2}-40}\\)",
+        "C) \\(f^{-1}(x)=\\frac{\\sqrt[3]{x-40}}{2}\\)",
+        "D) \\(f^{-1}(x)=\\frac{\\sqrt[3]{x}}{2}-40\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "72",
+      "type": "Geometry (Circles)",
+      "text": "In the $xy$-plane, the graph of $x^{2}+y^{2}=100$ is a circle. What is the radius of the circle?",
+      "math": [
+        "\\(x^{2}+y^{2}=100\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "10"
+    },
+    {
+      "number": "73",
+      "type": "Complex Numbers",
+      "text": "If $\\frac{6-2i}{5+3i}=a+bi$, where $a$ and $b$ are real numbers, what is the value of $b$?",
+      "math": [
+        "\\(\\frac{6-2i}{5+3i}=a+bi\\)",
+        "\\(a\\)",
+        "\\(b\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "-14/17"
+    },
+    {
+      "number": "74",
+      "type": "System of Inequalities",
+      "text": "In the $xy$-plane, what is the area of the region defined by the following system of inequalities?",
+      "math": [
+        "$$x\\geq 0$$",
+        "$$y\\geq 0$$",
+        "$$y\\leq -2x+10$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "25"
+    },
+    {
+      "number": "75",
+      "type": "Linear Equations / Graph",
+      "text": "The graph of $y=ax+b$ has a slope of $\\frac{1}{2}$ and passes through the point $(10,-4)$. What is the value of $b$?",
+      "math": [
+        "\\(y=ax+b\\)",
+        "\\(\\frac{1}{2}\\)",
+        "\\((10,-4)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "-9"
+    },
+    {
+      "number": "76",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the given figure, $m\\angle A=40^{\\circ}$, $m\\angle B=55^{\\circ}$ and $\\overline{DC}$ is parallel to $\\overline{EB}$. What is the measure of $\\angle E$",
+      "math": [
+        "\\(m\\angle A=40^{\\circ}\\)",
+        "\\(m\\angle B=55^{\\circ}\\)",
+        "\\(\\overline{DC}\\)",
+        "\\(\\overline{EB}\\)",
+        "\\(\\angle E\\)"
+      ],
+      "table": null,
+      "images": ["img_76_parallel_lines_triangle.png"],
+      "options": [],
+      "answer": "85"
+    },
+    {
+      "number": "77",
+      "type": "Algebra / Solving",
+      "text": "If $2x+2y+2z=28$ and $x=3y$, what is the value of $x+y+z$?",
+      "math": [
+        "\\(2x+2y+2z=28\\)",
+        "\\(x=3y\\)",
+        "\\(x+y+z\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 7",
+        "B) 14",
+        "C) 21",
+        "D) 28"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "78",
+      "type": "Functions",
+      "text": "The function $f(x)=a(x-b)^{2}+c$ has a vertex at $(-2, 11)$. What is the value of $b+c$?",
+      "math": [
+        "\\(f(x)=a(x-b)^{2}+c\\)",
+        "\\((-2, 11)\\)",
+        "\\(b+c\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "9"
+    },
+    {
+      "number": "79",
+      "type": "Geometry (Area)",
+      "text": "The length of the hypotenuse of a right triangle is 13 and the length of one of its legs is 5. What is the area of the triangle?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "30"
+    },
+    {
+      "number": "80",
+      "type": "Linear Equations",
+      "text": "The price of a tablet is $290,000. It costs the business $24,000 to manufacture each tablet and has an overhead of $150,000 per month. Which of the following equations represents the total profit $P$, in dollars, for $t$ tablets manufactured and sold?",
+      "math": [
+        "\\(P\\)",
+        "\\(t\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(P=290,000t-24,000t+150,000\\)",
+        "B) \\(P=266,000t-150,000\\)",
+        "C) \\(P=266,000t+150,000\\)",
+        "D) \\(P=290,000t-174,000\\)"
+      ],
+      "answer": "B"
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "number": "81",
+      "type": "Functions / Factoring",
+      "text": "If $f(x)=2x^{3}+ax^{2}+bx-4$ has roots $2$, $-1$, and $0.5$. What is the value of $a+b$?",
+      "math": [
+        "\\(f(x)=2x^{3}+ax^{2}+bx-4\\)",
+        "\\(2\\)",
+        "\\(-1\\)",
+        "\\(0.5\\)",
+        "\\(a+b\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "3"
+    },
+    {
+      "number": "82",
+      "type": "Geometry (Area)",
+      "text": "A circle with an area of $81\\pi$ square inches has a chord with a length of 18 inches. How far, in inches, is the chord from the center of the circle?",
+      "math": [
+        "\\(81\\pi\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "0"
+    },
+    {
+      "number": "83",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the given figure, $\\angle CAB=\\angle ADC=90^{\\circ}$, $\\overline{AC}$ is an altitude to the hypotenuse $\\overline{DB}$ of $\\triangle ABD$, $\\overline{AD}$ is an altitude to the hypotenuse $\\overline{CB}$ of $\\triangle CDB$. What is the value of $\\frac{\\overline{AC}}{\\overline{AD}}$?",
+      "math": [
+        "\\(\\angle CAB=\\angle ADC=90^{\\circ}\\)",
+        "\\(\\overline{AC}\\)",
+        "\\(\\overline{DB}\\)",
+        "\\(\\triangle ABD\\)",
+        "\\(\\overline{AD}\\)",
+        "\\(\\overline{CB}\\)",
+        "\\(\\triangle CDB\\)",
+        "\\(\\frac{\\overline{AC}}{\\overline{AD}}\\)"
+      ],
+      "table": null,
+      "images": ["img_83_right_triangle_altitudes.png"],
+      "options": [
+        "A) \\(1\\)",
+        "B) \\(2\\)",
+        "C) \\(\\frac{1}{2}\\)",
+        "D) \\(4\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "84",
+      "type": "Complex Numbers",
+      "text": "If $i^{2}=-1$, what is the value of the following expression?",
+      "math": [
+        "\\(i^{2}=-1\\)",
+        "$$\\frac{i^{20}+i^{121}+i^{222}}{i^{20}+i^{121}+i^{222}}$$"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "1"
+    },
+    {
+      "number": "85",
+      "type": "Functions",
+      "text": "If $f(x)=2x^{2}+x+1$ and $g(x)=x-2$, what is $g(f(x))$?",
+      "math": [
+        "\\(f(x)=2x^{2}+x+1\\)",
+        "\\(g(x)=x-2\\)",
+        "\\(g(f(x))\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(2x^{2}+x-1\\)",
+        "B) \\(2x^{2}+x+3\\)",
+        "C) \\(2x^{2}+5x+5\\)",
+        "D) \\(2x^{2}+5x-3\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "86",
+      "type": "Geometry (Surface Area / Volume)",
+      "text": "The volume of a cube is 216 cubic inches. What is the surface area of the cube, in square inches?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "216"
+    },
+    {
+      "number": "87",
+      "type": "System of Equations",
+      "text": "If $2x+y=12$ and $x=3y$, what is the value of $x+y$?",
+      "math": [
+        "\\(2x+y=12\\)",
+        "\\(x=3y\\)",
+        "\\(x+y\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "48/7"
+    },
+    {
+      "number": "88",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the given figure, which equation is correct?",
+      "math": [],
+      "table": null,
+      "images": ["img_88_right_triangle_trig.png"],
+      "options": [
+        "A) \\(\\sin B=\\frac{13}{12}\\)",
+        "B) \\(\\cos A=\\frac{12}{13}\\)",
+        "C) \\(\\tan B=\\frac{5}{13}\\)",
+        "D) \\(\\sin A=\\frac{5}{12}\\)"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "89",
+      "type": "Linear Equations",
+      "text": "The price of an iPad is $2000. It costs the company $1000 to manufacture each iPad and has an overhead of $10,000 per month. Which of the following equations represents the total profit $P$, in dollars, for $t$ tablets manufactured and sold?",
+      "math": [
+        "\\(P\\)",
+        "\\(t\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(P=1000t-10,000\\)",
+        "B) \\(P=1000t+10,000\\)",
+        "C) \\(P=2000t-10,000\\)",
+        "D) \\(P=2000t+10,000\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "90",
+      "type": "Geometry (Area)",
+      "text": "A circle is inscribed in a square with a side length of 26. What is the area, in square units, of the region that is outside the circle but inside the square?",
+      "math": [],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(676-169\\pi\\)",
+        "B) \\(676-13\\pi\\)",
+        "C) \\(52-169\\pi\\)",
+        "D) \\(676-6.5\\pi\\)"
+      ],
+      "answer": "A"
+    }
+  ]
+}
+{
+  "questions": [
+    {
+      "number": "91",
+      "type": "Functions / Domain",
+      "text": "For the given function, what is the value of $f(2)$?",
+      "math": [
+        "$$f(x) = \\begin{cases} x^{2}+7, & \\text{for } x\\leq -2 \\\\ \\sqrt{x+22}, & \\text{for } x>-2 \\end{cases}$$",
+        "\\(f(2)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 5",
+        "B) 6",
+        "C) 7",
+        "D) 11"
+      ],
+      "answer": "B"
+    },
+    {
+      "number": "92",
+      "type": "Geometry (Circles)",
+      "text": "In the $xy$-plane, the graph of $x^{2}+y^{2}=r^{2}$ is a circle. If the point $(3, 4)$ is on the circle, what is the value of $r^{2}$?",
+      "math": [
+        "\\(x^{2}+y^{2}=r^{2}\\)",
+        "\\((3, 4)\\)",
+        "\\(r^{2}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "25"
+    },
+    {
+      "number": "93",
+      "type": "Radicals / Solving",
+      "text": "The length of the hypotenuse of a right triangle is $\\sqrt{74}$ and the length of one of its legs is $\\sqrt{49}$. What is the area of the triangle?",
+      "math": [
+        "\\(\\sqrt{74}\\)",
+        "\\(\\sqrt{49}\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) 7",
+        "B) 35",
+        "C) 3.5",
+        "D) 70"
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "94",
+      "type": "Functions",
+      "text": "The function $f(x)=a(x-b)^{2}+c$ has a vertex at $(-2, 11)$. What is the value of $a(-2)$ if $a=5$?",
+      "math": [
+        "\\(f(x)=a(x-b)^{2}+c\\)",
+        "\\((-2, 11)\\)",
+        "\\(a=5\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "-10"
+    },
+    {
+      "number": "95",
+      "type": "Geometry (Diagram Required)",
+      "text": "In the given figure, $m\\angle A=40^{\\circ}$, $m\\angle B=55^{\\circ}$ and $\\overline{DC}$ is parallel to $\\overline{EB}$. What is the value of the measure of $\\angle D$?",
+      "math": [
+        "\\(m\\angle A=40^{\\circ}\\)",
+        "\\(m\\angle B=55^{\\circ}\\)",
+        "\\(\\overline{DC}\\)",
+        "\\(\\overline{EB}\\)",
+        "\\(\\angle D\\)"
+      ],
+      "table": null,
+      "images": ["img_95_parallel_lines_triangle_2.png"],
+      "options": [],
+      "answer": "40"
+    },
+    {
+      "number": "96",
+      "type": "Statistics / Margin of Error",
+      "text": "A university survey of 500 students showed that 89% of students preferred the new online learning system. The survey's margin of error is $2\\%$. Which of the following is the most appropriate range for the percentage of all students who prefer the new online learning system?",
+      "math": [
+        "\\(89\\%\\)",
+        "\\(2\\%\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(87\\%\\) to \\(89\\%\\)",
+        "B) \\(89\\%\\) to \\(91\\%\\)",
+        "C) \\(87\\%\\) to \\(91\\%\\)",
+        "D) \\(86\\%\\) to \\(92\\%\\)"
+      ],
+      "answer": "C"
+    },
+    {
+      "number": "97",
+      "type": "Linear Equations",
+      "text": "Which of the following is the equation of the line that passes through the point $(10, 1)$ and is perpendicular to the line $y=\\frac{1}{2}x+13$?",
+      "math": [
+        "\\((10, 1)\\)",
+        "\\(y=\\frac{1}{2}x+13\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(y=-2x+21\\)",
+        "B) \\(y=-2x+13\\)",
+        "C) \\(y=-2x+2\\)",
+        "D) \\(y=-2x-1\\)"
+      ],
+      "answer": "A"
+    },
+    {
+      "number": "98",
+      "type": "Inequalities",
+      "text": "What is the smallest integer value of $x$ that satisfies the inequality $4x-22>2x+10$?",
+      "math": [
+        "\\(4x-22>2x+10\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "17"
+    },
+    {
+      "number": "99",
+      "type": "Geometry (Circles)",
+      "text": "The equation of a circle is $x^{2}+y^{2}-2x+20y+82=0$. What is the radius of the circle?",
+      "math": [
+        "\\(x^{2}+y^{2}-2x+20y+82=0\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [],
+      "answer": "7"
+    },
+    {
+      "number": "100",
+      "type": "Functions",
+      "text": "If $f(x)=\\sqrt[3]{2x+40}$, what is $f^{-1}(x)$?",
+      "math": [
+        "\\(f(x)=\\sqrt[3]{2x+40}\\)",
+        "\\(f^{-1}(x)\\)"
+      ],
+      "table": null,
+      "images": [],
+      "options": [
+        "A) \\(f^{-1}(x)=x^{3}-20\\)",
+        "B) \\(f^{-1}(x)=\\frac{x^{3}}{2}+20\\)",
+        "C) \\(f^{-1}(x)=\\frac{x^{3}}{2}-20\\)",
+        "D) \\(f^{-1}(x)=\\frac{x^{3}}{2}-40\\)"
+      ],
+      "answer": "C"
+    }
+  ]
+}
