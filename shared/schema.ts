@@ -1,18 +1,36 @@
-import { sql } from "drizzle-orm";
-import { pgTable, text, varchar } from "drizzle-orm/pg-core";
-import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 
-export const users = pgTable("users", {
-  id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
-  username: text("username").notNull().unique(),
-  password: text("password").notNull(),
+export const questionSchema = z.object({
+  number: z.string(),
+  type: z.string(),
+  text: z.string(),
+  math: z.array(z.string()).default([]),
+  table: z.string().nullable(),
+  images: z.array(z.string()).default([]),
+  options: z.array(z.string()).default([]),
+  answer: z.string(),
 });
 
-export const insertUserSchema = createInsertSchema(users).pick({
-  username: true,
-  password: true,
+export type Question = z.infer<typeof questionSchema>;
+
+export const questionResponseSchema = z.object({
+  questions: z.array(questionSchema),
 });
 
-export type InsertUser = z.infer<typeof insertUserSchema>;
-export type User = typeof users.$inferSelect;
+export type QuestionResponse = z.infer<typeof questionResponseSchema>;
+
+export interface QuizState {
+  currentQuestionIndex: number;
+  answers: Record<number, string>;
+  eliminatedOptions: Record<number, string[]>;
+  checkedQuestions: Record<number, boolean>;
+  completedQuestions: Set<number>;
+  startTime: number | null;
+  elapsedTime: number;
+}
+
+export interface AnswerResult {
+  isCorrect: boolean;
+  userAnswer: string;
+  correctAnswer: string;
+}
